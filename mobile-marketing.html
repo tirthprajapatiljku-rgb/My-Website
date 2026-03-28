@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mobile Marketing – Movie Ticket Booking</title>
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:"Segoe UI", Arial, sans-serif;
+}
+
+body{
+    background:#f0f4f8;
+    color:#1f2937;
+    padding:40px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.header h1{
+    font-size:34px;
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+.header p{
+    font-size:16px;
+    color:#475569;
+    line-height:1.7;
+}
+
+/* BLOG GRID */
+.blog-grid{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:space-between;
+    margin-bottom:50px;
+}
+
+.blog{
+    background:#ffffff;
+    border-radius:12px;
+    border:1px solid #e2e8f0;
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+    overflow:hidden;
+    flex:1 1 calc(33.333% - 20px);
+    display:flex;
+    flex-direction:column;
+    transition:transform 0.3s ease;
+}
+
+.blog:hover{
+    transform:translateY(-5px);
+}
+
+.blog img{
+    width:100%;
+    height:250px;          /* height thoda increase for HD look */
+    object-fit:cover;
+    object-position:center;
+    image-rendering:auto;
+    border-bottom:1px solid #e2e8f0;
+}
+
+.blog-content{
+    padding:20px;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+.tag{
+    display:inline-block;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+    color:#ffffff;
+    margin-bottom:10px;
+}
+
+.app{background:#2563eb;}
+.ingame{background:#0ea5e9;}
+.sms{background:#1e40af;}
+.push{background:#0284c7;}
+
+.blog-content h2{
+    font-size:20px;
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+.blog-content p{
+    font-size:14px;
+    line-height:1.6;
+    color:#334155;
+    margin-bottom:10px;
+    flex-grow:1;
+}
+
+ul{
+    margin-left:20px;
+    margin-bottom:10px;
+}
+
+ul li{
+    margin-bottom:6px;
+}
+
+.footer{
+    text-align:center;
+    margin-top:60px;
+    font-size:14px;
+    color:#64748b;
+}
+
+/* Responsive */
+@media(max-width:1024px){
+    .blog{
+        flex:1 1 calc(50% - 20px);
+    }
+}
+
+@media(max-width:768px){
+    .blog-grid{
+        flex-direction:column;
+    }
+    .blog{
+        flex:1 1 100%;
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+    <div class="header">
+        <h1>📱 Mobile Marketing – Movie Ticket Booking</h1>
+        <p>
+            Mobile marketing is a powerful strategy for movie ticket booking platforms. 
+            This page explains <strong>different types of mobile marketing</strong> 
+            that help attract, engage, and convert users effectively.
+        </p>
+    </div>
+
+    <div class="blog-grid">
+        <!-- BLOG 1 -->
+        <div class="blog">
+      <img src="a1.jfif" alt="Mobile App Marketing" loading="lazy">
+            <div class="blog-content">
+                <span class="tag app">App-Based Marketing</span>
+                <h2>App-Based Mobile Marketing</h2>
+                <p>
+                    App-based marketing targets users directly through movie ticket booking apps. 
+                    Platforms like BookMyShow or Paytm Movies engage users via app features, notifications, 
+                    and exclusive offers.
+                </p>
+                <ul>
+                    <li>App-exclusive movie ticket discounts</li>
+                    <li>Loyalty points and rewards</li>
+                    <li>Personalized movie recommendations</li>
+                    <li>In-app banners and featured movies</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- BLOG 2 -->
+        <div class="blog">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e" alt="In Game Marketing">
+            <div class="blog-content">
+                <span class="tag ingame">In-Game Mobile Marketing</span>
+                <h2>In-Game Mobile Marketing</h2>
+                <p>
+                    In-game mobile marketing displays movie promotions within mobile games. 
+                    This method is creative, engaging, and reaches a young audience effectively.
+                </p>
+                <ul>
+                    <li>Movie trailer ads during gameplay</li>
+                    <li>Rewarded ads – watch ads to earn game coins</li>
+                    <li>Banners for upcoming movies within games</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- BLOG 3 -->
+        <div class="blog">
+            <img src="a2.jfif" alt="SMS Marketing">
+            <div class="blog-content">
+                <span class="tag sms">SMS Mobile Marketing</span>
+                <h2>SMS-Based Mobile Marketing</h2>
+                <p>
+                    SMS marketing is one of the fastest and most direct ways to communicate with users. 
+                    Text messages are sent directly to users' mobile phones.
+                </p>
+                <ul>
+                    <li>Movie release alerts</li>
+                    <li>Booking confirmation messages</li>
+                    <li>Limited-time discount codes</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- BLOG 4 -->
+        <div class="blog">
+            <img src="a5.jfif" alt="Push Notification Marketing">
+            <div class="blog-content">
+                <span class="tag push">Push Notification Marketing</span>
+                <h2>Push Notification Marketing</h2>
+                <p>
+                    Push notifications provide real-time updates to app users, encouraging them to return to the app. 
+                    When sent at the right time, they significantly improve conversion rates.
+                </p>
+                <ul>
+                    <li>Last-minute movie ticket offers</li>
+                    <li>Showtime reminders</li>
+                    <li>Suggestions for nearby theaters</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- BLOG 5 -->
+        <div class="blog">
+            <img src="a4.jfif" alt="Location Based Marketing">
+            <div class="blog-content">
+                <span class="tag app">Location-Based Marketing</span>
+                <h2>Location-Based Mobile Marketing</h2>
+                <p>
+                    Location-based marketing sends movie offers and suggestions based on users' real-time locations. 
+                    It effectively promotes nearby theaters and shows.
+                </p>
+                <ul>
+                    <li>Offers at nearby cinema halls</li>
+                    <li>Geo-fencing based discount notifications</li>
+                    <li>Location-specific movie recommendations</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- BLOG 6 -->
+        <div class="blog">
+            <img src="a6.png" alt="QR Code Marketing">
+            <div class="blog-content">
+                <span class="tag ingame">QR Code Based Marketing</span>
+                <h2>QR Code Based Mobile Marketing</h2>
+                <p>
+                    QR code marketing uses QR codes on posters, tickets, or digital screens to direct users 
+                    to the booking page instantly.
+                </p>
+                <ul>
+                    <li>Scan QR codes on movie posters to book tickets</li>
+                    <li>QR codes for theater entry with upcoming movie details</li>
+                    <li>QR-based discount coupons</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- BLOG 7 -->
+        <div class="blog">
+            <img src="a7.jfif" alt="Mobile App Promotion">
+            <div class="blog-content">
+                <span class="tag app">Mobile App Marketing</span>
+                <h2>Mobile App Marketing</h2>
+                <p>
+                    Mobile app marketing focuses on increasing app installs and keeping existing users active. 
+                    This is crucial for movie booking apps.
+                </p>
+                <ul>
+                    <li>Rewards for app installs</li>
+                    <li>App-only access to movie premieres</li>
+                    <li>Referral programs</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- BLOG 8 -->
+        <div class="blog">
+            <img src="a9.jfif" alt="Game Through Marketing">
+            <div class="blog-content">
+                <span class="tag ingame">Game Through Marketing</span>
+                <h2>Game Through Mobile Marketing</h2>
+                <p>
+                    Game-based marketing engages users through mini-games or contests to promote movies, 
+                    allowing them to win rewards.
+                </p>
+                <ul>
+                    <li>Spin & Win movie tickets</li>
+                    <li>Movie quiz games</li>
+                    <li>Score points and get ticket discounts</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="blog">
+     
+        <div class="blog-content">
+            <h2>Conclusion</h2>
+            <p>
+                Mobile marketing is essential for movie ticket booking platforms. 
+                By effectively balancing app-based marketing, in-game ads, SMS, and push notifications, 
+                platforms can significantly enhance user engagement and increase ticket sales.
+            </p>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 Movie Ticket Booking System | Mobile Marketing Blogs
+    </div>
+
+</div>
+</body>
+</html>

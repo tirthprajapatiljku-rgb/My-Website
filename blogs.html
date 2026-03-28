@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Ticket Booking System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        .container {
+            width: 500px;
+            margin: 50px auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            background-color: #e50914;
+            color: white;
+            border: none;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #b20710;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Movie Ticket Booking</h1>
+
+        <form>
+            <label for="name">Customer Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="movie">Select Movie</label>
+            <select id="movie" required>
+                <option value="">--Choose a movie--</option>
+                <option>Inception</option>
+                <option>Avengers: Endgame</option>
+                <option>Interstellar</option>
+                <option>Joker</option>
+            </select>
+
+            <label for="date">Select Date</label>
+            <input type="date" id="date" required>
+
+            <label for="time">Select Show Time</label>
+            <select id="time" required>
+                <option value="">--Choose time--</option>
+                <option>10:00 AM</option>
+                <option>1:00 PM</option>
+                <option>4:00 PM</option>
+                <option>7:00 PM</option>
+                <option>10:00 PM</option>
+            </select>
+
+            <label for="tickets">Number of Tickets</label>
+            <input type="number" id="tickets" min="1" max="10" required>
+
+            <button type="submit">Book Ticket</button>
+        </form>
+    </div>
+
+</body>
+</html>
